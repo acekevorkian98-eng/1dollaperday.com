@@ -1,6 +1,6 @@
 # 1DollarPerDay: full platform reference
 
-One block per reviewed platform, generated 2026-11-12 from the review pages at https://1dollaperday.com/reviews/. Short index: https://1dollaperday.com/llms.txt
+One block per reviewed platform, generated 2026-12-30 from the review pages at https://1dollaperday.com/reviews/. Short index: https://1dollaperday.com/llms.txt
 
 ## 2Captcha
 
@@ -1236,6 +1236,21 @@ RewardXP is a legitimate GPT site with a clean interface and an XP multiplier sy
 - Last updated: November 2026
 
 SnazzyPTC is a new, no-deposit PTC site and our own stab at building the best possible one. You earn BUCK for ads, surveys and offers, convert BUCK to dollars and cash out to FaucetPay from $0.10, one FaucetPay payout per 24 hours. BUCK is also a small, volatile Solana token on pump.fun. The site had 489 members on 6 November 2026 and doesn't have a public payout track record yet, so treat it as unproven.
+
+## StreamLabs.live
+
+- Review: https://1dollaperday.com/reviews/streamlabs-live
+- Verdict: Avoid
+- Category: Watch to earn
+- Status: Offline, closed or avoid
+- Site Type: Watch-to-earn with paid levels
+- Domain Registered: 16 November 2026
+- Free Level Pay: $0.002 a view, about $0.04 a day
+- Minimum Withdrawal: $5 (USDT TRC20 $7, Bitcoin $10)
+- Deposits: Can't be withdrawn
+- Operator: Not named
+
+Avoid StreamLabs.live. We think it's a scam. The site lists payouts from 27 October 2026, but its domain was only registered on 16 November 2026. The home page advertises $0.05 to $0.55 per view, while its own level table pays free users $0.002, capped at about $0.04 a day. The way to earn more is to buy "Views" with a deposit you can never withdraw. No company is named, and the terms page still carries a note to replace the placeholder text before launch.
 
 ## StreamPayz
 
