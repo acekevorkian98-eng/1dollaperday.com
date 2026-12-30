@@ -178,10 +178,10 @@ Platform directory generated 2026-12-30 from 95 review pages. Full per-platform 
 - [ClipCoin](https://1dollaperday.com/reviews/clipcoin): Watch-to-Earn Pick; Watch-to-earn (YouTube clips); pays via 11, incl. FaucetPay USDT, TRX, USDT BEP20
 - [FomoEarn](https://1dollaperday.com/reviews/fomoearn): Unproven; Watch-to-earn Android app; min payout $0.01 (USDT BEP-20)
 - [PixelPointTV Network](https://1dollaperday.com/reviews/pixelpointtv): Unproven; Watch-to-earn video sites; pays via Not stated
-- [VimeoViews](https://1dollaperday.com/reviews/vimeoviews): Use Caution; Sponsored-video watch-to-earn; min payout Not stated; pays via PayPal, crypto, bank, mobile money (claimed)
 - [StreamPayz](https://1dollaperday.com/reviews/streampayz): Site offline, 7/10; Watch & Earn; min payout Low (FaucetPay); pays via FaucetPay (Crypto); STATUS: StreamPayz is offline (October 23, 2026). The streampayz.com domain no longer resolves, so the site cannot be reached and any balance on it cannot be withdrawn. We have removed our sign-up links
 - [Cheddar.tv](https://1dollaperday.com/reviews/cheddartv): No Earnings Shown; User-video platform; STATUS: Verdict: not an earning site on the evidence, and now offline. Cheddar.tv's own pages show a video site with no way to earn, and the domain no longer resolves
 - [StreamLabs.live](https://1dollaperday.com/reviews/streamlabs-live): Avoid; Watch-to-earn with paid levels; min payout $5 (USDT TRC20 $7, Bitcoin $10)
+- [VimeoViews](https://1dollaperday.com/reviews/vimeoviews): Avoid; Sponsored-video watch-to-earn; min payout Not stated; pays via PayPal, crypto, bank, mobile money (claimed)
 
 ## About and policies
 
